@@ -1,0 +1,149 @@
+/* UTokyo Brand Studio — Color Tokens */
+/* Source: UTokyo Visual Identity Guidelines p.28 / p.12 / p.19 */
+/* Tone scale: VI tone step x10. 100 = black, 50 = family core, 0 = white. */
+/* NOTE: scale direction is inverted vs. Tailwind defaults (here higher = darker). */
+
+:root {
+  /* yellow — brand-core (core: --utbs-yellow-50) */
+  --utbs-yellow-100: #000000; /* VI 10 */
+  --utbs-yellow-95: #1A1500; /* VI 9.5 */
+  --utbs-yellow-90: #332900; /* VI 9 */
+  --utbs-yellow-85: #4D3E00; /* VI 8.5 */
+  --utbs-yellow-80: #665200; /* VI 8 */
+  --utbs-yellow-70: #997B00; /* VI 7 */
+  --utbs-yellow-60: #CCA400; /* VI 6 */
+  --utbs-yellow-50: #FFCD00; /* VI 5 */
+  --utbs-yellow-40: #FFD733; /* VI 4 */
+  --utbs-yellow-30: #FFE166; /* VI 3 */
+  --utbs-yellow-20: #FFEB99; /* VI 2 */
+  --utbs-yellow-15: #FFF0B3; /* VI 1.5 */
+  --utbs-yellow-10: #FFF5CC; /* VI 1 */
+  --utbs-yellow-5: #FFFAE6; /* VI 0.5 */
+  --utbs-yellow-0: #FFFFFF; /* VI 0 */
+  --utbs-yellow: var(--utbs-yellow-50);
+
+  /* blue — accent (core: --utbs-blue-50) */
+  --utbs-blue-100: #000000; /* VI 10 */
+  --utbs-blue-95: #010E18; /* VI 9.5 */
+  --utbs-blue-90: #021C30; /* VI 9 */
+  --utbs-blue-85: #032A47; /* VI 8.5 */
+  --utbs-blue-80: #04385F; /* VI 8 */
+  --utbs-blue-70: #07538F; /* VI 7 */
+  --utbs-blue-60: #096FBE; /* VI 6 */
+  --utbs-blue-50: #0B8BEE; /* VI 5 */
+  --utbs-blue-40: #3CA2F1; /* VI 4 */
+  --utbs-blue-30: #6DB9F5; /* VI 3 */
+  --utbs-blue-20: #9DD1F8; /* VI 2 */
+  --utbs-blue-15: #B6DCFA; /* VI 1.5 */
+  --utbs-blue-10: #CEE8FC; /* VI 1 */
+  --utbs-blue-5: #E7F3FD; /* VI 0.5 */
+  --utbs-blue-0: #FFFFFF; /* VI 0 */
+  --utbs-blue: var(--utbs-blue-50);
+
+  /* gray — neutral (core: --utbs-gray-50) */
+  --utbs-gray-100: #000000; /* VI 10 */
+  --utbs-gray-95: #0D0D0D; /* VI 9.5 */
+  --utbs-gray-90: #1A1A1A; /* VI 9 */
+  --utbs-gray-85: #262626; /* VI 8.5 */
+  --utbs-gray-80: #333333; /* VI 8 */
+  --utbs-gray-70: #4D4D4D; /* VI 7 */
+  --utbs-gray-60: #666666; /* VI 6 */
+  --utbs-gray-50: #808080; /* VI 5 */
+  --utbs-gray-40: #999999; /* VI 4 */
+  --utbs-gray-30: #B3B3B3; /* VI 3 */
+  --utbs-gray-20: #CCCCCC; /* VI 2 */
+  --utbs-gray-15: #D9D9D9; /* VI 1.5 */
+  --utbs-gray-10: #E6E6E6; /* VI 1 */
+  --utbs-gray-5: #F2F2F2; /* VI 0.5 */
+  --utbs-gray-0: #FFFFFF; /* VI 0 */
+  --utbs-gray: var(--utbs-gray-50);
+
+  /* green — accent (core: --utbs-green-50) */
+  --utbs-green-100: #000000; /* VI 10 */
+  --utbs-green-95: #051400; /* VI 9.5 */
+  --utbs-green-90: #0B2800; /* VI 9 */
+  --utbs-green-85: #103D00; /* VI 8.5 */
+  --utbs-green-80: #155100; /* VI 8 */
+  --utbs-green-70: #207900; /* VI 7 */
+  --utbs-green-60: #2AA200; /* VI 6 */
+  --utbs-green-50: #35CA00; /* VI 5 */
+  --utbs-green-40: #5DD533; /* VI 4 */
+  --utbs-green-30: #86DF66; /* VI 3 */
+  --utbs-green-20: #AEEA99; /* VI 2 */
+  --utbs-green-15: #C2EFB3; /* VI 1.5 */
+  --utbs-green-10: #D7F4CC; /* VI 1 */
+  --utbs-green-5: #EBFAE6; /* VI 0.5 */
+  --utbs-green-0: #FFFFFF; /* VI 0 */
+  --utbs-green: var(--utbs-green-50);
+
+  /* red — accent (core: --utbs-red-50) */
+  --utbs-red-100: #000000; /* VI 10 */
+  --utbs-red-95: #160205; /* VI 9.5 */
+  --utbs-red-90: #2B030A; /* VI 9 */
+  --utbs-red-85: #41050F; /* VI 8.5 */
+  --utbs-red-80: #560714; /* VI 8 */
+  --utbs-red-70: #810A1D; /* VI 7 */
+  --utbs-red-60: #AC0E27; /* VI 6 */
+  --utbs-red-50: #D71131; /* VI 5 */
+  --utbs-red-40: #DF415A; /* VI 4 */
+  --utbs-red-30: #E77083; /* VI 3 */
+  --utbs-red-20: #EFA0AD; /* VI 2 */
+  --utbs-red-15: #F3B8C1; /* VI 1.5 */
+  --utbs-red-10: #F7CFD6; /* VI 1 */
+  --utbs-red-5: #FBE7EA; /* VI 0.5 */
+  --utbs-red-0: #FFFFFF; /* VI 0 */
+  --utbs-red: var(--utbs-red-50);
+
+  /* purple — accent (core: --utbs-purple-50) */
+  --utbs-purple-100: #000000; /* VI 10 */
+  --utbs-purple-95: #0E0111; /* VI 9.5 */
+  --utbs-purple-90: #1D0122; /* VI 9 */
+  --utbs-purple-85: #2B0233; /* VI 8.5 */
+  --utbs-purple-80: #390344; /* VI 8 */
+  --utbs-purple-70: #560466; /* VI 7 */
+  --utbs-purple-60: #720688; /* VI 6 */
+  --utbs-purple-50: #8F07AA; /* VI 5 */
+  --utbs-purple-40: #A539BB; /* VI 4 */
+  --utbs-purple-30: #BC6ACC; /* VI 3 */
+  --utbs-purple-20: #D29CDD; /* VI 2 */
+  --utbs-purple-15: #DDB5E6; /* VI 1.5 */
+  --utbs-purple-10: #E9CDEE; /* VI 1 */
+  --utbs-purple-5: #F4E6F7; /* VI 0.5 */
+  --utbs-purple-0: #FFFFFF; /* VI 0 */
+  --utbs-purple: var(--utbs-purple-50);
+
+  /* cyan — accent (core: --utbs-cyan-50) */
+  --utbs-cyan-100: #000000; /* VI 10 */
+  --utbs-cyan-95: #09161A; /* VI 9.5 */
+  --utbs-cyan-90: #122C33; /* VI 9 */
+  --utbs-cyan-85: #1B434D; /* VI 8.5 */
+  --utbs-cyan-80: #245966; /* VI 8 */
+  --utbs-cyan-70: #378599; /* VI 7 */
+  --utbs-cyan-60: #49B2CC; /* VI 6 */
+  --utbs-cyan-50: #5BDEFF; /* VI 5 */
+  --utbs-cyan-40: #7CE5FF; /* VI 4 */
+  --utbs-cyan-30: #9DEBFF; /* VI 3 */
+  --utbs-cyan-20: #BDF2FF; /* VI 2 */
+  --utbs-cyan-15: #CEF5FF; /* VI 1.5 */
+  --utbs-cyan-10: #DEF8FF; /* VI 1 */
+  --utbs-cyan-5: #EFFCFF; /* VI 0.5 */
+  --utbs-cyan-0: #FFFFFF; /* VI 0 */
+  --utbs-cyan: var(--utbs-cyan-50);
+
+  /* --- semantic (suggestion, override freely) --- */
+  --utbs-brand: var(--utbs-yellow-50);
+  --utbs-text: var(--utbs-gray-90);
+  --utbs-text-strong: var(--utbs-gray-100);
+  --utbs-text-muted: var(--utbs-gray-60);
+  --utbs-text-subtle: var(--utbs-gray-40);
+  --utbs-bg: var(--utbs-gray-0);
+  --utbs-bg-subtle: var(--utbs-gray-5);
+  --utbs-bg-muted: var(--utbs-gray-10);
+  --utbs-border: var(--utbs-gray-10);
+  --utbs-border-strong: var(--utbs-gray-20);
+  --utbs-accent-blue: var(--utbs-blue-50);
+  --utbs-accent-red: var(--utbs-red-50);
+  --utbs-accent-green: var(--utbs-green-50);
+  --utbs-accent-purple: var(--utbs-purple-50);
+  --utbs-accent-cyan: var(--utbs-cyan-50);
+}
